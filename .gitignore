@@ -7,3 +7,6 @@ Gemfile.lock
 .DS_Store
 *.swp
 *~
+
+# Keep resume source local only (contains phone number)
+Mourya-Resume-Apple.docx

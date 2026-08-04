@@ -1,3 +1,6 @@
+- date: "Jun 2026"
+  content: "Paper <strong>A Multimodal RAG Platform for Feedback-Adaptive Assessment and Cognitive Scaffolding</strong> published at <strong>AIED 2026</strong>."
+
 - date: "Feb 2026"
   content: "Launched personal academic website!"
 
@@ -17,7 +20,7 @@
   content: "Started second research internship at <strong>HP Inc.</strong>, working on on-device AI and model quantization."
 
 - date: "Oct 2024"
-  content: "Paper on Affective Computing accepted at <strong>FIE 2025</strong>."
+  content: "Paper on Multimodal Quiz Generation via RAG with LLM-as-Judge Evaluation accepted at <strong>FIE 2025</strong>."
 
 - date: "Jul 2024"
   content: "Paper on Personalized Pedagogy accepted at <strong>AIED 2024</strong>."

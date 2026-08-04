@@ -8,6 +8,36 @@
     gap: 1rem;
   }
 
+  // Collapse nav into hamburger before links crowd the logo
+  .nav__logo {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .nav__toggle {
+    display: flex;
+  }
+
+  .nav__links {
+    position: fixed;
+    top: $nav-height;
+    left: 0;
+    right: 0;
+    background: rgba($color-white, 0.98);
+    backdrop-filter: blur(12px);
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+    gap: 0.5rem;
+    transform: translateY(-120%);
+    transition: transform $transition-base;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    &.open {
+      transform: translateY(0);
+    }
+  }
+
   .two-col {
     flex-direction: column;
     gap: 1rem;
@@ -84,30 +114,6 @@
 }
 
 @media (max-width: 480px) {
-  .nav__toggle {
-    display: flex;
-  }
-
-  .nav__links {
-    position: fixed;
-    top: $nav-height;
-    left: 0;
-    right: 0;
-    background: rgba($color-white, 0.98);
-    backdrop-filter: blur(12px);
-    flex-direction: column;
-    align-items: center;
-    padding: 1rem 0;
-    gap: 0.5rem;
-    transform: translateY(-120%);
-    transition: transform $transition-base;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-
-    &.open {
-      transform: translateY(0);
-    }
-  }
-
   .sidebar__photo {
     width: 100px;
     height: 100px;
