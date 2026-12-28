@@ -212,8 +212,12 @@ h2 + .year { margin-top: 0; }
 .life__row li:nth-child(n+2):nth-child(-n+4) small { color: #b9432e; }
 .life__caps { min-height: 3.2em; }
 
-.endorsed { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-family: var(--ui); font-size: 0.9em; font-weight: 600; color: var(--soft); }
-.endorsed img { height: 30px; width: auto; }
+.endorsed { display: flex; align-items: center; gap: 7px; margin-top: 14px; font-family: var(--ui); font-size: 0.9em; font-weight: 600; color: var(--soft); }
+.endorsed { flex-wrap: wrap; }
+.endorsed img { height: 24px; width: auto; }
+.endorsed span { font-size: 0.9em; white-space: nowrap; }
+.endorsed img.endorsed__hop { height: 28px; }
+.endorsed i { width: 1px; height: 30px; background: var(--rule); }
 .endorsed__note { margin-top: 4px; font-family: var(--ui); font-size: 0.74em; line-height: 1.4; color: var(--soft); }
 .cog__lb p.cog__lbhead span { color: #fff; }
 
