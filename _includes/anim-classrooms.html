@@ -1,27 +1,52 @@
-<figure class="anim cls" data-steps="5">
-  <div class="cls__stage">
-    <div class="box box--video" data-on="1"><span class="play" aria-hidden="true"></span>Lecture recording <small>18:31</small></div>
-    <div class="cls__tracks">
-      <div class="box" data-on="2"><b>Audio</b> transcript <small>Whisper</small></div>
-      <div class="box" data-on="2"><b>Frames</b> image embeddings <small>CLIP</small></div>
-      <div class="box" data-on="2"><b>Slides</b> on-screen text <small>OCR</small></div>
-    </div>
-    <div class="box box--index" data-on="3">One index, every chunk tagged with its timestamp</div>
-    <div class="cls__chat" data-on="4" data-off="5">
-      <p class="bubble bubble--q">How does testing fit into the V model?</p>
-      <p class="bubble bubble--a">From this lecture: <span class="ts">&#9654; 14:04</span> <span class="ts">&#9654; 17:09</span></p>
-    </div>
-    <div class="cls__quiz" data-on="5">
-      <p>Quiz at Bloom level</p>
-      <p class="levels"><span>Remember</span><span>Understand</span><span>Apply</span><span class="pick">Analyze</span><span>Evaluate</span><span>Create</span></p>
+<figure class="anim cls" data-steps="5" data-interval="4000" data-hold="6000">
+  <div class="cls__app">
+    <div class="cls__bar"><b>classrooms<i>.</i></b><span>Software Engineering</span></div>
+    <div class="cls__screens">
+      <div class="cls__screen cls__screen--up" data-on="1" data-off="3">
+        <div class="cls__upload">
+          <b>Upload Lecture</b>
+          <small>Lecture Title</small>
+          <span class="cls__field">Lecture 12: Software Testing</span>
+          <small>Video File</small>
+          <span class="cls__field cls__field--file"><i>Choose File</i></span>
+          <span class="cls__btn">Upload Lecture</span>
+        </div>
+        <div class="cls__proc">
+          <div class="box" data-on="2"><b>Audio</b> transcript <small>Whisper</small></div>
+          <div class="box" data-on="2"><b>Frames</b> image embeddings <small>CLIP</small></div>
+          <div class="box" data-on="2"><b>Slides</b> on-screen text <small>OCR</small></div>
+          <div class="cls__indexed" data-on="2">One index, every chunk tagged with its timestamp <span class="cls__ready">AI ready</span></div>
+        </div>
+      </div>
+      <div class="cls__screen cls__screen--watch" data-on="3" data-off="5">
+        <div class="cls__player">
+          <div class="cls__slide" aria-hidden="true"><b>Software Product Vision</b><span><i>Describes</i><i>Explains</i><i>Sets</i></span></div>
+          <div class="cls__progress" aria-hidden="true"><i></i></div>
+          <small>12:16 / 18:31</small>
+          <p class="cls__topics"><span>software development</span><span>V model</span><span>requirement elicitation</span><span>software design</span></p>
+        </div>
+        <div class="cls__tutor" data-on="4" data-off="5">
+          <div class="cls__tutorhead"><b>AI Tutor</b><span class="cls__ready">Ready</span></div>
+          <p class="bubble bubble--q">How does testing fit into the V model?</p>
+          <p class="bubble bubble--a">In the V model, testing fits as a verification phase that corresponds to each phase of development&hellip;
+            <small>From this lecture</small><span class="ts">&#9654; 14:04</span><span class="ts">&#9654; 12:09</span></p>
+        </div>
+      </div>
+      <div class="cls__screen cls__screen--quiz" data-on="5">
+        <p class="cls__qmeta"><span class="lvl lvl--1">L1 &middot; Remember</span><span class="lvl lvl--t">MCQ</span><small>91% confidence</small></p>
+        <p class="cls__q"><b>Q1.</b> According to the lecture, what is the definition of a software requirement provided by IEEE?</p>
+        <p class="cls__opt"><b>A.</b> A condition or capability needed by a developer to solve a problem or achieve an objective.</p>
+        <p class="cls__opt cls__opt--ok"><b>B.</b> A condition or capability needed by a user to solve a problem or achieve an objective. &#10003;</p>
+        <p class="cls__more"><span class="lvl lvl--2">L2 &middot; Understand</span><span class="lvl lvl--4">L4 &middot; Analyze</span><small>more questions, each tagged with its level</small></p>
+      </div>
     </div>
   </div>
   <div class="anim__caps">
-    <p data-cap="1">A lecture recording goes in.</p>
-    <p data-cap="2">It is read three ways: what was said, what was shown, what was written on the slides.</p>
-    <p data-cap="3">Everything lands in one retrieval index (multimodal RAG).</p>
-    <p data-cap="4">A student asks a question. The tutor answers with links to the exact moments in the video.</p>
-    <p data-cap="5">An instructor picks a Bloom level and gets a quiz written at that level.</p>
+    <p data-cap="1">An instructor uploads a lecture recording.</p>
+    <p data-cap="2">It is read three ways: what was said, what was shown, what was written on the slides. Everything lands in one retrieval index (multimodal RAG).</p>
+    <p data-cap="3">Students watch the lecture, with the topics it covers listed underneath.</p>
+    <p data-cap="4">A student asks a question. The tutor answers from the lecture and links the exact moments in the video.</p>
+    <p data-cap="5">The quiz generator writes questions at a chosen level of Bloom's Taxonomy. Each one is tagged with its level, ready to review.</p>
   </div>
   {% include anim-foot.html %}
 </figure>

@@ -1,19 +1,28 @@
-<figure class="anim qnt" data-steps="3" data-interval="3400">
+<figure class="anim qnt" data-steps="5" data-interval="3600" data-hold="5500">
+  <ol class="life__row qnt__row">
+    <li data-on="1" data-keep><small>pre-training</small>Domain-adaptive</li>
+    <li data-on="2" data-keep><small>fine-tuning</small>LoRA</li>
+    <li data-on="3" data-keep><small>quantization</small>W8A8</li>
+    <li data-on="4" data-keep><small>export</small>ONNX</li>
+    <li data-on="5" data-keep><small>inference</small>On the printer</li>
+  </ol>
   <div class="qnt__grid" aria-hidden="true">
     {% assign floats = "0.4127,-1.0932,0.0871,0.7714,-0.2265,1.3408,-0.6590,0.0143,0.9026,-0.3381,0.5519,-1.2207" | split: "," %}
     {% assign ints = "41,-109,9,77,-23,127,-66,1,90,-34,55,-122" | split: "," %}
-    {% for f in floats %}<span><b data-on="1" data-off="2">{{ f }}</b><b class="int" data-on="2">{{ ints[forloop.index0] }}</b></span>{% endfor %}
+    {% for f in floats %}<span><b data-on="1" data-off="3">{{ f }}</b><b class="int" data-on="3">{{ ints[forloop.index0] }}</b></span>{% endfor %}
   </div>
   <div class="qnt__size">
-    <span class="qnt__label"><b data-on="1" data-off="2">32-bit floats</b><b data-on="2">8-bit integers</b></span>
-    <i><b data-on="2" data-keep></b></i>
-    <span class="qnt__x" data-on="2">4x smaller</span>
+    <span class="qnt__label"><b data-on="1" data-off="3">32-bit floats</b><b data-on="3">8-bit integers</b></span>
+    <i><b data-on="3" data-keep></b></i>
+    <span class="qnt__x" data-on="3">4x smaller</span>
   </div>
-  <p class="qnt__chip" data-on="3">Runs on the printer's own CPU. No GPU, no cloud.</p>
+  <p class="qnt__doc" data-on="5">Scanned page: &ldquo;Invoice for <mark>Jane Doe</mark>, <mark>555-0100</mark>, <mark>12 Example St</mark>&rdquo; <small>illustrative text; highlights are detected PII</small></p>
   <div class="anim__caps">
-    <p data-cap="1">A fine-tuned model stores its weights as 32-bit floating point numbers.</p>
-    <p data-cap="2">Quantization maps weights and activations to 8-bit integers (W8A8).</p>
-    <p data-cap="3">The model is a quarter of the size and fits on edge hardware.</p>
+    <p data-cap="1">Start from a pretrained transformer and continue pre-training it on in-domain documents.</p>
+    <p data-cap="2">Fine-tune it for the task, here spotting personal information (PII) in scanned documents.</p>
+    <p data-cap="3">Quantization maps weights and activations from 32-bit floats to 8-bit integers (W8A8). The model is a quarter of the size.</p>
+    <p data-cap="4">The quantized model is exported to ONNX for the device's runtime.</p>
+    <p data-cap="5">It runs on the printer's own CPU. No GPU, no cloud.</p>
   </div>
   {% include anim-foot.html %}
 </figure>

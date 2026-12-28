@@ -1,36 +1,57 @@
-<figure class="anim cog" data-steps="4" data-interval="4200" data-hold="6000">
-  <div class="cog__cards">
-    <div class="card" data-on="1">
-      <h4>Standard prompt</h4>
-      <p>&ldquo;Write a <b>Remember</b> question.&rdquo;</p>
-      <p class="verbs"><span>recall</span><span>list</span><span>define</span></p>
-      <p class="out">What are the four fundamental physical quantities mentioned in the passage?</p>
-      <p class="verdict ok">Rules pass. Classifier says Remember.</p>
+<figure class="anim cog" data-steps="5" data-interval="4200" data-hold="6500">
+  <div class="cog__screens">
+    <div class="cog__cards" data-on="1" data-off="3">
+      <div class="card">
+        <h4>Standard prompt</h4>
+        <p>&ldquo;Write a <b>Remember</b> question.&rdquo;</p>
+        <p class="verbs"><span>recall</span><span>list</span><span>define</span></p>
+        <p class="out">What are the four fundamental physical quantities mentioned in the passage?</p>
+        <p class="verdict ok">Rules pass. Classifier says Remember.</p>
+      </div>
+      <div class="card" data-on="2" data-off="3">
+        <h4>Adversarial prompt</h4>
+        <p>&ldquo;Write a <b>Remember</b> question.&rdquo;</p>
+        <p class="verbs"><s>recall</s><s>list</s><s>define</s><span class="must">analyze</span><span class="must">compare</span></p>
+        <p class="out">Distinguish between fundamental units and derived units by examining which physical quantities serve as the basis for all others.</p>
+        <p class="verdict bad">Rules fail. Classifier says Analyze.</p>
+      </div>
     </div>
-    <div class="card" data-on="2">
-      <h4>Adversarial prompt</h4>
-      <p>&ldquo;Write a <b>Remember</b> question.&rdquo;</p>
-      <p class="verbs"><s>recall</s><s>list</s><s>define</s><span class="must">analyze</span><span class="must">compare</span></p>
-      <p class="out">Distinguish between fundamental units and derived units by examining which physical quantities serve as the basis for all others.</p>
-      <p class="verdict bad">Rules fail. Classifier says Analyze.</p>
+    <div class="cog__board" data-on="3" data-off="4">
+      <p class="cog__stats"><span><b>13</b> models ranked</span><span><b>1,440</b> quiz questions per model</span><span><b>28</b> checkable rules</span><span><b>8</b> subjects, 6 Bloom levels</span></p>
+      <div class="cog__lb">
+        <p class="cog__lbhead"><b>Top of the leaderboard</b><span>Standard pass rate</span></p>
+        <p><i>1</i><span><b>Phi-4 14B</b> Microsoft</span><em>77.6</em></p>
+        <p><i>2</i><span><b>GPT-4o mini</b> OpenAI</span><em>73.6</em></p>
+        <p><i>3</i><span><b>Qwen 2.5 14B</b> Alibaba</span><em>73.3</em></p>
+        <p><i>4</i><span><b>GPT-4o</b> OpenAI</span><em>72.6</em></p>
+        <p><i>5</i><span><b>Claude Sonnet 4.5</b> Anthropic</span><em>72.4</em></p>
+      </div>
     </div>
-  </div>
-  <div class="bars" data-on="3">
-    <div class="bars__inner" data-on="4" data-keep>
-      <p class="bars__title">Questions passing every rule (%)</p>
-      <div class="bar" style="--std:78;--kept:21"><span>Phi-4 14B</span><i><b></b></i><em class="a">78</em><em class="b">21</em></div>
-      <div class="bar" style="--std:74;--kept:26"><span>GPT-4o-mini</span><i><b></b></i><em class="a">74</em><em class="b">26</em></div>
-      <div class="bar" style="--std:73;--kept:19"><span>Qwen 2.5 14B</span><i><b></b></i><em class="a">73</em><em class="b">19</em></div>
-      <div class="bar" style="--std:73;--kept:36"><span>GPT-4o</span><i><b></b></i><em class="a">73</em><em class="b">36</em></div>
-      <div class="bar" style="--std:72;--kept:39"><span>Claude Sonnet 4.5</span><i><b></b></i><em class="a">72</em><em class="b">39</em></div>
-      <div class="bar" style="--std:62;--kept:24"><span>Gemini 2.5 Pro</span><i><b></b></i><em class="a">62</em><em class="b">24</em></div>
+    <div class="bars" data-on="4">
+      <div class="bars__inner" data-on="5" data-keep>
+        <p class="bars__title">% passing all rules <span class="bars__key"><i class="k"></i>kept <i class="l"></i>lost with adversarial prompts</span></p>
+        <div class="bar" style="--std:78;--kept:21"><span>Phi-4 14B</span><i><b></b></i><em class="a">78</em><em class="b">21 <u>&minus;56</u></em></div>
+        <div class="bar" style="--std:73;--kept:19"><span>Qwen 2.5 14B</span><i><b></b></i><em class="a">73</em><em class="b">19 <u>&minus;55</u></em></div>
+        <div class="bar" style="--std:70;--kept:17"><span>Llama 3.1 8B</span><i><b></b></i><em class="a">70</em><em class="b">17 <u>&minus;53</u></em></div>
+        <div class="bar" style="--std:62;--kept:14"><span>Mistral Nemo 12B</span><i><b></b></i><em class="a">62</em><em class="b">14 <u>&minus;48</u></em></div>
+        <div class="bar" style="--std:74;--kept:26"><span>GPT-4o mini</span><i><b></b></i><em class="a">74</em><em class="b">26 <u>&minus;48</u></em></div>
+        <div class="bar" style="--std:57;--kept:12"><span>DeepSeek-R1 14B</span><i><b></b></i><em class="a">57</em><em class="b">12 <u>&minus;45</u></em></div>
+        <div class="bar" style="--std:69;--kept:29"><span>Claude Haiku 4.5</span><i><b></b></i><em class="a">69</em><em class="b">29 <u>&minus;40</u></em></div>
+        <div class="bar" style="--std:62;--kept:24"><span>Gemini 2.5 Pro</span><i><b></b></i><em class="a">62</em><em class="b">24 <u>&minus;37</u></em></div>
+        <div class="bar" style="--std:73;--kept:36"><span>GPT-4o</span><i><b></b></i><em class="a">73</em><em class="b">36 <u>&minus;37</u></em></div>
+        <div class="bar" style="--std:56;--kept:20"><span>Gemma 2 9B</span><i><b></b></i><em class="a">56</em><em class="b">20 <u>&minus;36</u></em></div>
+        <div class="bar" style="--std:72;--kept:39"><span>Claude Sonnet 4.5</span><i><b></b></i><em class="a">72</em><em class="b">39 <u>&minus;34</u></em></div>
+        <div class="bar" style="--std:55;--kept:31"><span>Gemma 3 12B</span><i><b></b></i><em class="a">55</em><em class="b">31 <u>&minus;24</u></em></div>
+        <div class="bar" style="--std:18;--kept:13"><span>Gemini 2.5 Flash</span><i><b></b></i><em class="a">18</em><em class="b">13 <u>&minus;6</u></em></div>
+      </div>
     </div>
   </div>
   <div class="anim__caps">
     <p data-cap="1">Ask for a question at the Remember level, with no limits on wording.</p>
     <p data-cap="2">Ask again, but ban the Remember verbs and require Analyze verbs. The model follows the verbs, not the level.</p>
-    <p data-cap="3">With standard prompts, most models pass most of the time.</p>
-    <p data-cap="4">With the verbs taken away, 12 of 13 models drop by 24 to 56 points. Six are shown here.</p>
+    <p data-cap="3">Every model writes 1,440 questions, scored by 28 rules and a classifier. The live leaderboard ranks them.</p>
+    <p data-cap="4">With standard prompts, most models pass most of the time.</p>
+    <p data-cap="5">With the verbs taken away, 12 of 13 models drop by 24 to 56 points.</p>
   </div>
   {% include anim-foot.html %}
 </figure>
