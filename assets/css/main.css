@@ -217,7 +217,11 @@ h2 + .year { margin-top: 0; }
 .project .project__link a + a { background: #fff; color: #1b4f8f; }
 .project .project__link a::after { content: "\2197"; font-size: 0.95em; }
 .project .project__link a:hover, .project .project__link a:focus-visible { background: #e2604a; border-color: #e2604a; color: #fff; transform: translateY(-1px); }
-.project__logo { margin-top: 14px; }
+.project .project__link { justify-content: center; }
+.project__logo { margin-top: 14px; text-align: center; }
+.project__logo img { display: inline-block; }
+.project .endorsed { justify-content: center; }
+.project .endorsed__note { text-align: center; }
 .project__logo img { height: 34px; width: auto; }
 .project__logo--sm img { height: 26px; }
 .project__text h3 small { font-weight: 500; font-size: 0.72em; color: var(--soft); }
