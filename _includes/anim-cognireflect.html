@@ -1,22 +1,30 @@
-<figure class="anim crf" data-steps="4" data-interval="3800" data-hold="5500">
+<figure class="anim crf cfr" data-steps="6" data-interval="3800" data-hold="6000">
   <div class="crf__paper" data-on="1">
     <b>This week's minute paper</b>
     <p><small>What did you find interesting?</small>&ldquo;Seeing how graph search explores a maze.&rdquo;</p>
-    <p><small>What did you find challenging?</small>&ldquo;I still get lost on when recursion should stop.&rdquo;</p>
+    <p><small>What did you find challenging?</small>&ldquo;I still get lost on when recursion should stop. A classmate said pointers were confusing, but I was fine with them.&rdquo;</p>
     <small>illustrative answers</small>
   </div>
-  <div class="crf__arrow" data-on="2" aria-hidden="true">language model extracts the topics &darr;</div>
-  <div class="crf__chips">
-    <div class="crf__chip crf__chip--mud" data-on="2"><small>Muddiest point</small>Recursion base cases</div>
-    <div class="crf__chip crf__chip--spark" data-on="2"><small>Sparked curiosity</small>Graph search</div>
+  <div class="crf__arrow" data-on="2" aria-hidden="true">locally hosted LLM extracts the topics &darr;</div>
+  <div class="crf__chips crf__chips--3">
+    <div class="crf__chip crf__chip--spark" data-on="2"><small>Sparked curiosity</small>Graph search
+      <span class="cfr__checks"><em data-on="4">NLI: supported</em><em class="ok" data-on="5">annotator: grounded</em></span></div>
+    <div class="crf__chip crf__chip--mud" data-on="2"><small>Muddiest point</small>Recursion base cases
+      <span class="cfr__checks"><em data-on="4">NLI: supported</em><em class="ok" data-on="5">annotator: grounded</em></span></div>
+    <div class="crf__chip crf__chip--mud" data-on="2"><small>Muddiest point</small>Pointers
+      <span class="cfr__checks"><em data-on="4">NLI: supported</em><em class="bad" data-on="5">annotator: not this student's difficulty</em></span></div>
   </div>
-  <div class="crf__class" data-on="3"><b>Instructor view</b> the whole class, week by week, and each student</div>
-  <div class="crf__class crf__class--lo" data-on="4"><b>Learning outcomes</b> what students say, connected to the outcomes the instructor set</div>
+  <div class="crf__stack">
+  <div class="crf__class" data-on="3" data-off="4"><b>Instructor dashboard</b> the whole class, week by week, and each student</div>
+    <p class="cog__stats cfr__stats" data-on="6"><span><b>6</b> course offerings</span><span><b>1,139</b> reflections</span><span><b>3,165</b> topics</span></p>
+  </div>
   <div class="anim__caps">
     <p data-cap="1">Each week students note what they found interesting and what they found challenging.</p>
-    <p data-cap="2">A language model reads every reflection and pulls out the prominent topics and the muddiest points.</p>
-    <p data-cap="3">The instructor sees how the class is learning, week by week.</p>
-    <p data-cap="4">Topics are connected to the course's learning outcomes, so teaching can follow what students actually struggle with.</p>
+    <p data-cap="2">A locally hosted language model reads every reflection and pulls out the topics. No student text leaves the campus server.</p>
+    <p data-cap="3">The instructor sees the muddiest points and what sparked curiosity, week by week.</p>
+    <p data-cap="4">Can the topics be trusted? A natural language inference (NLI) guardrail checks each one against the text. All three words appear, so all three pass.</p>
+    <p data-cap="5">Human annotators catch what the guardrail missed: &ldquo;pointers&rdquo; is in the text, but it was not this student's difficulty.</p>
+    <p data-cap="6">The ConFeRA paper reports this over six course offerings: most topics were grounded, and the guardrail did not detect the ones that were not.</p>
   </div>
   {% include anim-foot.html %}
 </figure>
