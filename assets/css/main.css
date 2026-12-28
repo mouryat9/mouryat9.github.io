@@ -20,7 +20,7 @@ body {
   background: var(--page);
   color: var(--ink);
   font-family: var(--text);
-  font-size: 18.5px;
+  font-size: 16.5px;
   line-height: 1.62;
 }
 
@@ -134,7 +134,7 @@ h2 + .year { margin-top: 0; }
 /* ---- small screens ---- */
 
 @media (max-width: 640px) {
-  body { font-size: 17.5px; }
+  body { font-size: 16px; }
   .wrap { padding: 0 20px; }
   .intro { grid-template-columns: 1fr; gap: 22px; margin: 28px 0 40px; }
   .intro__photo { max-width: 280px; }
@@ -463,3 +463,6 @@ h2 {
   main section { margin-bottom: 60px; }
   .project, .lede + .project { padding: 18px 16px; }
 }
+
+/* smaller base text; keep the animations readable */
+.anim { font-size: 0.88em; }
