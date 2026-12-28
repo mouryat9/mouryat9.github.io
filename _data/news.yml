@@ -7,7 +7,7 @@
   content: "<a href=\"https://cogbench.us\">cogbench.us</a> relaunched as an open leaderboard: anyone can submit a model's generations and get scored."
 
 - date: "Dec 2026"
-  content: "Paper on student reflection analytics and NLI faithfulness guardrails at <strong>LLM 2026</strong> in Las Vegas."
+  content: "Presented <strong>ConFeRA</strong>, our paper on student reflection analytics and NLI faithfulness guardrails, at <strong>LLM 2026</strong> in Las Vegas."
 
 - date: "Nov 2026"
   content: "<strong>CogBench</strong> accepted to the <strong>NeurIPS 2026</strong> Evaluations &amp; Datasets Track."
