@@ -1,9 +1,6 @@
 # Smaller projects, shown as the "Also" list. The main ones are written
 # out in _layouts/home.html, each with its animation from _includes/anim-*.html.
 
-- name: "Cogni-Reflect"
-  description: "is a learning analytics platform for lecture video Q&amp;A, with student and teacher dashboards and interaction tracking for education research."
-
 - name: "AgentPDPR"
   description: "is an agentic recommender that helps educators find pedagogical design patterns, planning over 300+ structured patterns with self-critique and session memory. Its simpler predecessor, PDPR Explorer, is a retrieval app over the same patterns."
 
