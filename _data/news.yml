@@ -4,6 +4,9 @@
   content: "Defended my dissertation, <em>Multimodal AI for Interactive Tutoring and Cognitive Assessment in Education</em>."
 
 - date: "Dec 2026"
+  content: "Presented the <strong>CogBench</strong> poster at <strong>NeurIPS 2026</strong> in Atlanta."
+
+- date: "Dec 2026"
   content: "Rebuilt <a href=\"https://cogbench.us\">cogbench.us</a> as an open leaderboard. Anyone can submit a model now."
 
 - date: "Dec 2026"

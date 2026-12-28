@@ -3,10 +3,8 @@ layout: default
 ---
 
 <section class="intro">
-  <img class="intro__photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="{{ site.author }} in doctoral regalia at the Kennesaw State University commencement" width="800" height="1200">
-  <div class="intro__text">
-    <h1>Mourya Teja Kunuku</h1>
-    <p class="intro__role">PhD in Computer Science, Kennesaw State University</p>
+  <div class="intro__side">
+    <img class="intro__photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="{{ site.author }} in doctoral regalia at the Kennesaw State University commencement" width="800" height="1200">
     <p class="intro__contact">
       <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
       <a href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a> &middot;
@@ -15,9 +13,9 @@ layout: default
       <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
     </p>
   </div>
-</section>
-
-<section id="research">
+  <div class="intro__text" id="research">
+    <h1>Mourya Teja Kunuku</h1>
+    <p class="intro__role">PhD in Computer Science, Kennesaw State University</p>
   <p>
     I defended my PhD in Computer Science at Kennesaw State University in December 2026, where I
     worked with Nasrin Dehbozorgi.
@@ -51,82 +49,55 @@ layout: default
     I am looking for research roles in LLM evaluation and applied research. Email is the best way
     to reach me.
   </p>
-</section>
-
-<section id="news">
-  <h2>News</h2>
-  <ul class="dated">
-    {% for item in site.data.news limit:5 %}
-    <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
-    {% endfor %}
-  </ul>
-  <details>
-    <summary>Older news</summary>
-    <ul class="dated">
-      {% for item in site.data.news offset:5 %}
-      <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
-      {% endfor %}
-    </ul>
-  </details>
-</section>
-
-<section id="training">
-  <h2>Where my work sits in the model lifecycle</h2>
-  {% include anim-lifecycle.html %}
+  </div>
 </section>
 
 <section id="projects">
-  <h2>Things I've built</h2>
+  <h2>Projects</h2>
+  <p class="lede">Each one plays through how it works, step by step.</p>
 
-  <article class="project">
-    <h3>Classrooms</h3>
+  <article class="project" id="classrooms">
+    <div class="project__text">
+      <h3>Classrooms</h3>
+      <p>The platform I built for my dissertation. Upload a lecture recording and students can question it; the tutor answers with links to the exact moment in the video. Evaluated on 11 software engineering lectures with a panel of four LLM judges.</p>
+      <p class="project__link"><a href="https://classrooms.work" target="_blank" rel="noopener">classrooms.work</a></p>
+    </div>
     {% include anim-classrooms.html %}
-    <div class="project__body">
-      <a class="project__shot" href="https://classrooms.work" target="_blank" rel="noopener"><img src="{{ '/assets/images/classrooms.jpg' | relative_url }}" alt="Classrooms lecture page: the video on the left, the AI tutor answering with links to moments in the lecture on the right" loading="lazy"></a>
-      <div>
-        <p>The platform I built for my dissertation. You upload a lecture recording; it transcribes the audio, reads the slides and on-screen text, and indexes all of it. I evaluated it on 11 software engineering lectures, with a panel of four LLM judges that agreed 89.6% of the time.</p>
-        <p class="project__link"><a href="https://classrooms.work" target="_blank" rel="noopener">classrooms.work</a></p>
-      </div>
-    </div>
   </article>
-
-  <article class="project">
-    <h3>CogBench</h3>
+  <article class="project" id="cogbench">
+    <div class="project__text">
+      <h3>CogBench</h3>
+      <p>My NeurIPS 2026 benchmark. It checks whether a model writes a question at the cognitive level you asked for, or just copies the verbs. 18,720 generations from 13 models, scored by a 28-rule checker and a fine-tuned BERT classifier.</p>
+      <p class="project__link"><a href="https://cogbench.us" target="_blank" rel="noopener">cogbench.us</a> &middot; <a href="https://github.com/mouryat9/CogBench/tree/main/v2" target="_blank" rel="noopener">code</a></p>
+    </div>
     {% include anim-cogbench.html %}
-    <div class="project__body">
-      <a class="project__shot" href="{{ '/assets/images/cogbench-poster.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/cogbench-poster.jpg' | relative_url }}" alt="The CogBench poster presented at NeurIPS 2026" loading="lazy"></a>
-      <div>
-        <p>My NeurIPS 2026 benchmark: 18,720 generations from 13 models, scored by a 28-rule checker and a fine-tuned BERT classifier. The site is an open leaderboard, so you can score your own model.</p>
-        <p class="project__link"><a href="https://cogbench.us" target="_blank" rel="noopener">cogbench.us</a> &middot; <a href="https://github.com/mouryat9/CogBench/tree/main/v2" target="_blank" rel="noopener">code</a></p>
-      </div>
-    </div>
   </article>
-
-  <article class="project">
-    <h3>Hopscotch</h3>
+  <article class="project" id="hopscotch">
+    <div class="project__text">
+      <h3>Hopscotch</h3>
+      <p>A web app that walks students through designing a research study in nine steps, with a locally hosted LLM as the tutor. I built it and keep it running for real classes.</p>
+      <p class="project__link"><a href="https://hopscotch4all.com" target="_blank" rel="noopener">hopscotch4all.com</a></p>
+    </div>
     {% include anim-hopscotch.html %}
-    <div class="project__body">
-      <a class="project__shot" href="https://hopscotch4all.com" target="_blank" rel="noopener"><img src="{{ '/assets/images/hopscotch.jpg' | relative_url }}" alt="The Hopscotch home page" loading="lazy"></a>
-      <div>
-        <p>A web app that walks students through designing a research study in nine steps, with a locally hosted LLM and RAG as the tutor. I built it and keep it running; it handles classes, a conceptual framework editor and PDF export.</p>
-        <p class="project__link"><a href="https://hopscotch4all.com" target="_blank" rel="noopener">hopscotch4all.com</a></p>
-      </div>
+  </article>
+  <article class="project" id="hp">
+    <div class="project__text">
+      <h3>On-device AI at HP Inc.</h3>
+      <p>Over two internships I fine-tuned transformers for PII detection on scanned documents and quantized them to run on printer CPUs.</p>
+      
     </div>
-  </article>
-
-  <article class="project">
-    <h3>On-device AI at HP Inc.</h3>
     {% include anim-quant.html %}
-    <p>Over two internships I fine-tuned transformers for PII detection on scanned documents, quantized them to run on printer CPUs, and built LLM-based field extraction pipelines.</p>
   </article>
-
-  <article class="project">
-    <h3>ConFeRA</h3>
+  <article class="project" id="confera">
+    <div class="project__text">
+      <h3>ConFeRA</h3>
+      <p>An open-source tool that shows instructors what students found interesting or hard in their weekly reflections. Run over six course offerings: 1,139 reflections, 3,165 topics.</p>
+      
+    </div>
     {% include anim-confera.html %}
-    <p>An open-source tool that shows instructors what students found interesting or hard in their weekly reflections. We ran it over six course offerings (1,139 reflections, 3,165 topics); annotators judged 90 to 95% of topics at least partially grounded, and the NLI guardrail missed the rest.</p>
   </article>
 
-  <h3 class="also">Also</h3>
+  <h3 class="also">Smaller projects</h3>
   <ul class="also__list">
     {% for p in site.data.projects %}
     <li><strong>{{ p.name }}</strong> {{ p.description }}</li>
@@ -134,25 +105,58 @@ layout: default
   </ul>
 </section>
 
-<section id="publications">
-  <h2>Publications</h2>
-  {% include publications.html %}
+<section id="news">
+  <h2>News</h2>
+  <div class="news">
+    <div class="news__list">
+  <ul class="dated">
+    {% for item in site.data.news limit:6 %}
+    <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
+    {% endfor %}
+  </ul>
+  <details>
+    <summary>Older news</summary>
+    <ul class="dated">
+      {% for item in site.data.news offset:6 %}
+      <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
+      {% endfor %}
+    </ul>
+  </details>
+    </div>
+    <figure class="news__photos">
+      <img src="{{ '/assets/images/news/neurips-poster.jpg' | relative_url }}" alt="{{ site.author }} standing beside the CogBench poster at NeurIPS 2026" width="1100" height="825" loading="lazy">
+      <img src="{{ '/assets/images/news/neurips-welcome.jpg' | relative_url }}" alt="{{ site.author }} beside the Welcome to Atlanta NeurIPS 2026 sign" width="1100" height="825" loading="lazy">
+      <figcaption>Presenting the CogBench poster at NeurIPS 2026 in Atlanta, December 2026.</figcaption>
+    </figure>
+  </div>
 </section>
 
-<section id="awards">
+<section id="training">
+  <h2>Where my work sits in training a model</h2>
+  {% include anim-lifecycle.html %}
+</section>
+
+<div class="split">
+  <section id="publications">
+  <h2>Publications</h2>
+  {% include publications.html %}
+  </section>
+  <div class="split__side">
+    <section id="awards">
   <h2>Awards and service</h2>
   <ul class="dated">
     {% for award in site.data.awards %}
     <li><span class="dated__when">{{ award.year }}</span><span>{{ award.title }}{% if award.org %}, {{ award.org }}{% endif %}</span></li>
     {% endfor %}
   </ul>
-</section>
-
-<section id="beyond">
+    </section>
+    <section id="beyond">
   <h2>Away from the keyboard</h2>
   <p>
     You'll usually find me on a trail somewhere. I like hiking to a good viewpoint and long drives
     on mountain roads. Otherwise it's board game nights,
     pickup basketball, and hunting for new coffee shops and local food spots.
   </p>
-</section>
+    </section>
+  </div>
+</div>
