@@ -212,6 +212,11 @@ h2 + .year { margin-top: 0; }
 .life__row li:nth-child(n+2):nth-child(-n+4) small { color: #b9432e; }
 .life__caps { min-height: 3.2em; }
 
+.project .project__link { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; font-family: var(--ui); font-size: 0.92em; }
+.project .project__link a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border: 1.5px solid #1b4f8f; border-radius: 999px; background: #1b4f8f; color: #fff; font-weight: 600; text-decoration: none; transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+.project .project__link a + a { background: #fff; color: #1b4f8f; }
+.project .project__link a::after { content: "\2197"; font-size: 0.95em; }
+.project .project__link a:hover, .project .project__link a:focus-visible { background: #e2604a; border-color: #e2604a; color: #fff; transform: translateY(-1px); }
 .project__logo { margin-top: 14px; }
 .project__logo img { height: 34px; width: auto; }
 .project__logo--sm img { height: 26px; }
