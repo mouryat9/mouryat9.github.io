@@ -1,0 +1,36 @@
+<figure class="anim cog" data-steps="4" data-interval="4200" data-hold="6000">
+  <div class="cog__cards">
+    <div class="card" data-on="1">
+      <h4>Standard prompt</h4>
+      <p>&ldquo;Write a <b>Remember</b> question.&rdquo;</p>
+      <p class="verbs"><span>recall</span><span>list</span><span>define</span></p>
+      <p class="out">What are the four fundamental physical quantities mentioned in the passage?</p>
+      <p class="verdict ok">Rules pass. Classifier says Remember.</p>
+    </div>
+    <div class="card" data-on="2">
+      <h4>Adversarial prompt</h4>
+      <p>&ldquo;Write a <b>Remember</b> question.&rdquo;</p>
+      <p class="verbs"><s>recall</s><s>list</s><s>define</s><span class="must">analyze</span><span class="must">compare</span></p>
+      <p class="out">Distinguish between fundamental units and derived units by examining which physical quantities serve as the basis for all others.</p>
+      <p class="verdict bad">Rules fail. Classifier says Analyze.</p>
+    </div>
+  </div>
+  <div class="bars" data-on="3">
+    <div class="bars__inner" data-on="4" data-keep>
+      <p class="bars__title">Questions passing every rule (%)</p>
+      <div class="bar" style="--std:78;--kept:21"><span>Phi-4 14B</span><i><b></b></i><em class="a">78</em><em class="b">21</em></div>
+      <div class="bar" style="--std:74;--kept:26"><span>GPT-4o-mini</span><i><b></b></i><em class="a">74</em><em class="b">26</em></div>
+      <div class="bar" style="--std:73;--kept:19"><span>Qwen 2.5 14B</span><i><b></b></i><em class="a">73</em><em class="b">19</em></div>
+      <div class="bar" style="--std:73;--kept:36"><span>GPT-4o</span><i><b></b></i><em class="a">73</em><em class="b">36</em></div>
+      <div class="bar" style="--std:72;--kept:39"><span>Claude Sonnet 4.5</span><i><b></b></i><em class="a">72</em><em class="b">39</em></div>
+      <div class="bar" style="--std:62;--kept:24"><span>Gemini 2.5 Pro</span><i><b></b></i><em class="a">62</em><em class="b">24</em></div>
+    </div>
+  </div>
+  <div class="anim__caps">
+    <p data-cap="1">Ask for a question at the Remember level, with no limits on wording.</p>
+    <p data-cap="2">Ask again, but ban the Remember verbs and require Analyze verbs. The model follows the verbs, not the level.</p>
+    <p data-cap="3">With standard prompts, most models pass most of the time.</p>
+    <p data-cap="4">With the verbs taken away, 12 of 13 models drop by 24 to 56 points. Six are shown here.</p>
+  </div>
+  {% include anim-foot.html %}
+</figure>

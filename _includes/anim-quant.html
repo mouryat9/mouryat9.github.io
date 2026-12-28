@@ -1,0 +1,19 @@
+<figure class="anim qnt" data-steps="3" data-interval="3400">
+  <div class="qnt__grid" aria-hidden="true">
+    {% assign floats = "0.4127,-1.0932,0.0871,0.7714,-0.2265,1.3408,-0.6590,0.0143,0.9026,-0.3381,0.5519,-1.2207" | split: "," %}
+    {% assign ints = "41,-109,9,77,-23,127,-66,1,90,-34,55,-122" | split: "," %}
+    {% for f in floats %}<span><b data-on="1" data-off="2">{{ f }}</b><b class="int" data-on="2">{{ ints[forloop.index0] }}</b></span>{% endfor %}
+  </div>
+  <div class="qnt__size">
+    <span class="qnt__label"><b data-on="1" data-off="2">32-bit floats</b><b data-on="2">8-bit integers</b></span>
+    <i><b data-on="2" data-keep></b></i>
+    <span class="qnt__x" data-on="2">4x smaller</span>
+  </div>
+  <p class="qnt__chip" data-on="3">Runs on the printer's own CPU. No GPU, no cloud.</p>
+  <div class="anim__caps">
+    <p data-cap="1">A fine-tuned model stores its weights as 32-bit floating point numbers.</p>
+    <p data-cap="2">Quantization maps weights and activations to 8-bit integers (W8A8).</p>
+    <p data-cap="3">The model is a quarter of the size and fits on edge hardware.</p>
+  </div>
+  {% include anim-foot.html %}
+</figure>

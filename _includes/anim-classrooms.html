@@ -1,0 +1,27 @@
+<figure class="anim cls" data-steps="5">
+  <div class="cls__stage">
+    <div class="box box--video" data-on="1"><span class="play" aria-hidden="true"></span>Lecture recording <small>18:31</small></div>
+    <div class="cls__tracks">
+      <div class="box" data-on="2"><b>Audio</b> transcript <small>Whisper</small></div>
+      <div class="box" data-on="2"><b>Frames</b> image embeddings <small>CLIP</small></div>
+      <div class="box" data-on="2"><b>Slides</b> on-screen text <small>OCR</small></div>
+    </div>
+    <div class="box box--index" data-on="3">One index, every chunk tagged with its timestamp</div>
+    <div class="cls__chat" data-on="4" data-off="5">
+      <p class="bubble bubble--q">How does testing fit into the V model?</p>
+      <p class="bubble bubble--a">From this lecture: <span class="ts">&#9654; 14:04</span> <span class="ts">&#9654; 17:09</span></p>
+    </div>
+    <div class="cls__quiz" data-on="5">
+      <p>Quiz at Bloom level</p>
+      <p class="levels"><span>Remember</span><span>Understand</span><span>Apply</span><span class="pick">Analyze</span><span>Evaluate</span><span>Create</span></p>
+    </div>
+  </div>
+  <div class="anim__caps">
+    <p data-cap="1">A lecture recording goes in.</p>
+    <p data-cap="2">It is read three ways: what was said, what was shown, what was written on the slides.</p>
+    <p data-cap="3">Everything lands in one retrieval index (multimodal RAG).</p>
+    <p data-cap="4">A student asks a question. The tutor answers with links to the exact moments in the video.</p>
+    <p data-cap="5">An instructor picks a Bloom level and gets a quiz written at that level.</p>
+  </div>
+  {% include anim-foot.html %}
+</figure>

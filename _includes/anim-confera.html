@@ -1,0 +1,14 @@
+<figure class="anim cfr" data-steps="4" data-interval="3800" data-hold="5500">
+  <blockquote data-on="1">&ldquo;Recursion finally made sense this week. A classmate said pointers were confusing, but I was fine with them.&rdquo; <small>illustrative reflection</small></blockquote>
+  <ul class="cfr__topics">
+    <li data-on="2"><small>interest</small>recursion <em data-on="3">NLI: supported</em> <em class="h ok" data-on="4">annotator: grounded</em></li>
+    <li data-on="2"><small>challenge</small>pointers <em data-on="3">NLI: supported</em> <em class="h bad" data-on="4">annotator: not this student's difficulty</em></li>
+  </ul>
+  <div class="anim__caps">
+    <p data-cap="1">A student writes a weekly reflection.</p>
+    <p data-cap="2">A locally hosted LLM pulls out topics of interest and difficulty.</p>
+    <p data-cap="3">A natural language inference guardrail checks each topic against the text. Both words appear, so both pass.</p>
+    <p data-cap="4">Human annotators catch what the guardrail missed: the word is in the text, but it was not this student's difficulty. In our study the guardrail did not detect ungrounded topics.</p>
+  </div>
+  {% include anim-foot.html %}
+</figure>

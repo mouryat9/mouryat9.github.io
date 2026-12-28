@@ -1,10 +1,10 @@
 # News, newest first. content: HTML allowed.
 
 - date: "Dec 2026"
-  content: "Defended my PhD dissertation, <em>Multimodal AI for Interactive Tutoring and Cognitive Assessment in Education</em>, at Kennesaw State University."
+  content: "Defended my dissertation, <em>Multimodal AI for Interactive Tutoring and Cognitive Assessment in Education</em>."
 
 - date: "Dec 2026"
-  content: "<a href=\"https://cogbench.us\">cogbench.us</a> relaunched as an open leaderboard: anyone can submit a model's generations and get scored."
+  content: "Rebuilt <a href=\"https://cogbench.us\">cogbench.us</a> as an open leaderboard. Anyone can submit a model now."
 
 - date: "Dec 2026"
   content: "Presented <strong>ConFeRA</strong>, our paper on student reflection analytics and NLI faithfulness guardrails, at <strong>LLM 2026</strong> in Las Vegas."

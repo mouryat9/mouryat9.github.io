@@ -1,0 +1,17 @@
+<figure class="anim life" data-steps="5" data-interval="5200" data-hold="6500">
+  <ol class="life__row">
+    <li data-on="1" data-keep><small>pretraining</small>Pretrained model</li>
+    <li data-on="2" data-keep><small>post-training</small>Fine-tuning</li>
+    <li data-on="3" data-keep><small>post-training</small>Rewards and evaluation</li>
+    <li data-on="4" data-keep><small>post-training</small>Quantization</li>
+    <li data-on="5" data-keep><small>inference</small>Serving</li>
+  </ol>
+  <div class="anim__caps life__caps">
+    <p data-cap="1"><strong>Pretraining.</strong> I start from pretrained open-weight models. When the target domain is far from what the model saw in pretraining, I continue pretraining on in-domain text first (domain-adaptive pre-training) before any task tuning.</p>
+    <p data-cap="2"><strong>Fine-tuning.</strong> Supervised fine-tuning with LoRA and QLoRA, and instruction tuning, on 8B to 14B open-weight models. Full fine-tuning for smaller transformers: the BERT classifier behind CogBench's score, and PII detectors at HP.</p>
+    <p data-cap="3"><strong>Rewards and evaluation.</strong> CogBench scores every generation with 28 rules and a classifier, no human in the loop. That is the kind of automatic verifier a reinforcement learning loop needs as its reward. I also run panels of LLM judges and check them against human raters.</p>
+    <p data-cap="4"><strong>Quantization.</strong> 8-bit weights and activations (W8A8), static and dynamic, to make models 4x smaller and run them on printer CPUs with ONNX Runtime.</p>
+    <p data-cap="5"><strong>Serving.</strong> Retrieval-augmented systems on locally hosted open-weight models, used by real classes: Classrooms and Hopscotch.</p>
+  </div>
+  {% include anim-foot.html %}
+</figure>

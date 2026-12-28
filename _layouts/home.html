@@ -2,160 +2,157 @@
 layout: default
 ---
 
-<section class="hero">
-  <div class="wrap hero__grid">
-    <div class="hero__text">
-      <p class="eyebrow">PhD, Computer Science &middot; Kennesaw State University</p>
-      <h1 class="hero__name">Mourya Teja Kunuku</h1>
-      <p class="hero__lede">
-        I build multimodal AI systems for teaching and learning, and benchmarks that
-        test whether language models actually do what we ask of them.
-      </p>
-      <p class="hero__links">
-        <a class="btn btn--solid" href="mailto:{{ site.email }}">Email me</a>
-        <a class="btn" href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a>
-        <a class="btn" href="{{ site.google_scholar }}" target="_blank" rel="noopener">Scholar</a>
-        <a class="btn" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
-      </p>
-    </div>
-    <div class="hero__photo">
-      <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Portrait of {{ site.author }}" width="865" height="685">
-    </div>
+<section class="intro">
+  <img class="intro__photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="{{ site.author }} in doctoral regalia at the Kennesaw State University commencement" width="800" height="1200">
+  <div class="intro__text">
+    <h1>Mourya Teja Kunuku</h1>
+    <p class="intro__role">PhD in Computer Science, Kennesaw State University</p>
+    <p class="intro__contact">
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+      <a href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a> &middot;
+      <a href="{{ site.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a> &middot;
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a> &middot;
+      <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
   </div>
+</section>
 
-  <div class="wrap">
-    <ul class="now">
-      <li>
-        <span class="now__label">December 2026</span>
-        <span class="now__text">Defended my PhD dissertation on multimodal AI for tutoring and assessment</span>
-      </li>
-      <li>
-        <span class="now__label">NeurIPS 2026</span>
-        <span class="now__text">CogBench in the Evaluations &amp; Datasets Track</span>
-      </li>
-      <li>
-        <span class="now__label">Live</span>
-        <span class="now__text"><a href="https://cogbench.us" target="_blank" rel="noopener">cogbench.us</a>, an open leaderboard for Bloom-level question generation</span>
-      </li>
+<section id="research">
+  <p>
+    I defended my PhD in Computer Science at Kennesaw State University in December 2026, where I
+    worked with Nasrin Dehbozorgi.
+    My work sits between two things: AI systems that help people learn, and ways of checking
+    whether language models actually do what they are asked.
+  </p>
+  <p>
+    For my dissertation I built <a href="#projects">Classrooms</a>, a platform that takes a recorded
+    lecture (the audio, the slides, the text on screen) and turns it into something a student can
+    question. The tutor answers with a link to the exact moment in the video, and the quizzes are
+    written at a chosen level of Bloom's Taxonomy.
+  </p>
+  <p>
+    <a href="https://cogbench.us" target="_blank" rel="noopener">CogBench</a>, my NeurIPS 2026 paper,
+    asks a related question. When you ask a model for a question at a given cognitive level, is it
+    following the level or just the verbs? Take away the usual verbs and 12 of the 13 models I
+    tested drop by 24 to 56 points.
+  </p>
+  <p>
+    I have also spent two summers at HP Inc. getting quantized models to run on printer hardware,
+    and before the PhD I built document understanding systems at UST. I have an M.S. from
+    St. Cloud State University, and I review for ICML.
+    I have published 11 peer-reviewed papers, at NeurIPS, AIED, SIGCSE, FIE and ASEE and in IEEE Transactions on Education.
+  </p>
+  <p>
+    On the training side my hands-on work is post-training: domain-adaptive pre-training, LoRA and
+    QLoRA fine-tuning of 8B to 14B open-weight models, evaluation with rule checkers, classifiers
+    and LLM judges, and 8-bit quantization for on-device inference.
+  </p>
+  <p>
+    I am looking for research roles in LLM evaluation and applied research. Email is the best way
+    to reach me.
+  </p>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <ul class="dated">
+    {% for item in site.data.news limit:5 %}
+    <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
+    {% endfor %}
+  </ul>
+  <details>
+    <summary>Older news</summary>
+    <ul class="dated">
+      {% for item in site.data.news offset:5 %}
+      <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
+      {% endfor %}
     </ul>
-  </div>
+  </details>
 </section>
 
-<section class="band" id="about">
-  <div class="wrap band__grid">
-    <h2 class="band__title">About</h2>
-    <div class="band__body prose">
-      <p>
-        I recently defended my PhD in Computer Science at Kennesaw State University, advised by
-        Dr. Nasrin Dehbozorgi. My dissertation, <em>Multimodal AI for Interactive Tutoring and
-        Cognitive Assessment in Education</em>, builds systems that take in lecture videos
-        (speech, slides and on-screen text), generate assessments aligned with Bloom's Taxonomy
-        through cognitive scaffolding, and tutor students adaptively with Bloom's-aware retrieval.
-      </p>
-      <p>
-        More broadly I work on large language models, retrieval-augmented generation, agentic
-        systems and AI evaluation. My NeurIPS 2026 paper, <strong>CogBench</strong>, measures how
-        much an LLM's ability to write a question at a requested cognitive level depends on
-        surface verb cues, across 13 models and 18,720 generations.
-      </p>
-      <p>
-        I have published 11 peer-reviewed papers, at NeurIPS, AIED, SIGCSE, FIE and ASEE and in IEEE Transactions on Education.
-        I review for ICML and spent two research internships at HP Inc. putting quantized models
-        onto edge hardware. Before the PhD I earned an M.S. at St. Cloud State University and
-        built document understanding systems at UST.
-      </p>
-      <ul class="chips">
-        <li>LLM evaluation</li>
-        <li>Retrieval-augmented generation</li>
-        <li>Multimodal systems</li>
-        <li>Agentic AI</li>
-        <li>Fine-tuning and quantization</li>
-        <li>AI in education</li>
-      </ul>
-    </div>
-  </div>
+<section id="training">
+  <h2>Where my work sits in the model lifecycle</h2>
+  {% include anim-lifecycle.html %}
 </section>
 
-<section class="band" id="publications">
-  <div class="wrap band__grid">
-    <h2 class="band__title">Publications</h2>
-    <div class="band__body">
-      {% include publications.html %}
-    </div>
-  </div>
-</section>
+<section id="projects">
+  <h2>Things I've built</h2>
 
-<section class="band" id="projects">
-  <div class="wrap band__grid">
-    <h2 class="band__title">Projects</h2>
-    <div class="band__body">
-      <div class="features">
-        {% for p in site.data.projects %}{% if p.featured %}
-        <article class="feature">
-          <p class="feature__kicker">{{ p.kicker }}</p>
-          <h3 class="feature__name">{{ p.name }}</h3>
-          <p class="feature__desc">{{ p.description }}</p>
-          <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
-          {% if p.link %}<a class="feature__link" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.link_label }} <span aria-hidden="true">&rarr;</span></a>{% endif %}
-        </article>
-        {% endif %}{% endfor %}
-      </div>
-      <div class="projects">
-        {% for p in site.data.projects %}{% unless p.featured %}
-        <article class="project">
-          <h3 class="project__name">{{ p.name }}</h3>
-          <p class="project__desc">{{ p.description }}</p>
-          <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
-        </article>
-        {% endunless %}{% endfor %}
+  <article class="project">
+    <h3>Classrooms</h3>
+    {% include anim-classrooms.html %}
+    <div class="project__body">
+      <a class="project__shot" href="https://classrooms.work" target="_blank" rel="noopener"><img src="{{ '/assets/images/classrooms.jpg' | relative_url }}" alt="Classrooms lecture page: the video on the left, the AI tutor answering with links to moments in the lecture on the right" loading="lazy"></a>
+      <div>
+        <p>The platform I built for my dissertation. You upload a lecture recording; it transcribes the audio, reads the slides and on-screen text, and indexes all of it. I evaluated it on 11 software engineering lectures, with a panel of four LLM judges that agreed 89.6% of the time.</p>
+        <p class="project__link"><a href="https://classrooms.work" target="_blank" rel="noopener">classrooms.work</a></p>
       </div>
     </div>
-  </div>
+  </article>
+
+  <article class="project">
+    <h3>CogBench</h3>
+    {% include anim-cogbench.html %}
+    <div class="project__body">
+      <a class="project__shot" href="{{ '/assets/images/cogbench-poster.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/cogbench-poster.jpg' | relative_url }}" alt="The CogBench poster presented at NeurIPS 2026" loading="lazy"></a>
+      <div>
+        <p>My NeurIPS 2026 benchmark: 18,720 generations from 13 models, scored by a 28-rule checker and a fine-tuned BERT classifier. The site is an open leaderboard, so you can score your own model.</p>
+        <p class="project__link"><a href="https://cogbench.us" target="_blank" rel="noopener">cogbench.us</a> &middot; <a href="https://github.com/mouryat9/CogBench/tree/main/v2" target="_blank" rel="noopener">code</a></p>
+      </div>
+    </div>
+  </article>
+
+  <article class="project">
+    <h3>Hopscotch</h3>
+    {% include anim-hopscotch.html %}
+    <div class="project__body">
+      <a class="project__shot" href="https://hopscotch4all.com" target="_blank" rel="noopener"><img src="{{ '/assets/images/hopscotch.jpg' | relative_url }}" alt="The Hopscotch home page" loading="lazy"></a>
+      <div>
+        <p>A web app that walks students through designing a research study in nine steps, with a locally hosted LLM and RAG as the tutor. I built it and keep it running; it handles classes, a conceptual framework editor and PDF export.</p>
+        <p class="project__link"><a href="https://hopscotch4all.com" target="_blank" rel="noopener">hopscotch4all.com</a></p>
+      </div>
+    </div>
+  </article>
+
+  <article class="project">
+    <h3>On-device AI at HP Inc.</h3>
+    {% include anim-quant.html %}
+    <p>Over two internships I fine-tuned transformers for PII detection on scanned documents, quantized them to run on printer CPUs, and built LLM-based field extraction pipelines.</p>
+  </article>
+
+  <article class="project">
+    <h3>ConFeRA</h3>
+    {% include anim-confera.html %}
+    <p>An open-source tool that shows instructors what students found interesting or hard in their weekly reflections. We ran it over six course offerings (1,139 reflections, 3,165 topics); annotators judged 90 to 95% of topics at least partially grounded, and the NLI guardrail missed the rest.</p>
+  </article>
+
+  <h3 class="also">Also</h3>
+  <ul class="also__list">
+    {% for p in site.data.projects %}
+    <li><strong>{{ p.name }}</strong> {{ p.description }}</li>
+    {% endfor %}
+  </ul>
 </section>
 
-<section class="band" id="news">
-  <div class="wrap band__grid">
-    <h2 class="band__title">News</h2>
-    <div class="band__body">
-      <ul class="timeline">
-        {% for item in site.data.news %}
-        <li>
-          <span class="timeline__date">{{ item.date }}</span>
-          <span class="timeline__text">{{ item.content }}</span>
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
+<section id="publications">
+  <h2>Publications</h2>
+  {% include publications.html %}
 </section>
 
-<section class="band" id="awards">
-  <div class="wrap band__grid">
-    <h2 class="band__title">Awards &amp; service</h2>
-    <div class="band__body">
-      <ul class="timeline">
-        {% for award in site.data.awards %}
-        <li>
-          <span class="timeline__date">{{ award.year }}</span>
-          <span class="timeline__text"><strong>{{ award.title }}</strong>{% if award.org %}, {{ award.org }}{% endif %}</span>
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
+<section id="awards">
+  <h2>Awards and service</h2>
+  <ul class="dated">
+    {% for award in site.data.awards %}
+    <li><span class="dated__when">{{ award.year }}</span><span>{{ award.title }}{% if award.org %}, {{ award.org }}{% endif %}</span></li>
+    {% endfor %}
+  </ul>
 </section>
 
-<section class="band band--last" id="beyond">
-  <div class="wrap band__grid">
-    <h2 class="band__title">Beyond research</h2>
-    <div class="band__body prose">
-      <p>
-        When I'm not training models or reading papers, you'll likely find me on a trail
-        somewhere. I love hiking and chasing scenic viewpoints, and long drives through
-        mountain roads. I also enjoy board game nights, pickup basketball, and finding new
-        coffee shops and local food spots.
-      </p>
-    </div>
-  </div>
+<section id="beyond">
+  <h2>Away from the keyboard</h2>
+  <p>
+    You'll usually find me on a trail somewhere. I like hiking to a good viewpoint and long drives
+    on mountain roads. Otherwise it's board game nights,
+    pickup basketball, and hunting for new coffee shops and local food spots.
+  </p>
 </section>
