@@ -217,6 +217,7 @@ h2 + .year { margin-top: 0; }
 .project .project__link a + a { background: #fff; color: #1b4f8f; }
 .project .project__link a::after { content: "\2197"; font-size: 0.95em; }
 .project .project__link a:hover, .project .project__link a:focus-visible { background: #e2604a; border-color: #e2604a; color: #fff; transform: translateY(-1px); }
+.intro__side .intro__contact { text-align: center; }
 .project .project__link { justify-content: center; }
 .project__logo { margin-top: 14px; text-align: center; }
 .project__logo img { display: inline-block; }
