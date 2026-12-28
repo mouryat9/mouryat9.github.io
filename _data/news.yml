@@ -1,6 +1,9 @@
 # News, newest first. content: HTML allowed.
 
 - date: "Dec 2026"
+  content: "Walked at the <strong>Kennesaw State University</strong> commencement as a PhD graduate."
+
+- date: "Dec 2026"
   content: "Defended my dissertation, <em>Multimodal AI for Interactive Tutoring and Cognitive Assessment in Education</em>."
 
 - date: "Dec 2026"

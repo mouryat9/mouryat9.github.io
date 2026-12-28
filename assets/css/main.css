@@ -74,6 +74,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .news { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 52px; align-items: start; }
 .news__photos { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .news__photos img { width: 100%; border-radius: 4px; }
+.news__media { display: grid; gap: 28px; }
+.news__photos--grad { grid-template-columns: minmax(0, 8fr) minmax(0, 9fr); }
+.news__tall { grid-row: span 2; position: relative; }
+.news__tall img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 60% 20%; }
 .news__photos figcaption { grid-column: 1 / -1; font-family: var(--ui); font-size: 0.84em; color: var(--soft); }
 
 /* publications beside awards */
@@ -316,4 +320,6 @@ h2 + .year { margin-top: 0; }
 @media (max-width: 640px) {
   .intro { grid-template-columns: 1fr; }
   .news__photos { grid-template-columns: 1fr; }
+  .news__tall { grid-row: auto; }
+  .news__tall img { position: static; height: auto; }
 }

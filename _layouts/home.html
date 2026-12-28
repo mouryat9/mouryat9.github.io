@@ -15,7 +15,11 @@ layout: default
   </div>
   <div class="intro__text" id="research">
     <h1>Mourya Teja Kunuku</h1>
-    <p class="intro__role">PhD in Computer Science, Kennesaw State University</p>
+    <p class="intro__role">Research Scientist, HP Inc. &middot; PhD in Computer Science, Kennesaw State University</p>
+  <p>
+    I am a research scientist at HP Inc., where I work on agentic workflow architecture for
+    platform-level applications and on forecasting research.
+  </p>
   <p>
     I defended my PhD in Computer Science at Kennesaw State University in December 2026, where I
     worked with Nasrin Dehbozorgi.
@@ -35,7 +39,7 @@ layout: default
     tested drop by 24 to 56 points.
   </p>
   <p>
-    I have also spent two summers at HP Inc. getting quantized models to run on printer hardware,
+    Before joining HP full time I spent two summers there as a research intern, getting quantized models to run on printer hardware,
     and before the PhD I built document understanding systems at UST. I have an M.S. from
     St. Cloud State University, and I review for ICML.
     I have published 11 peer-reviewed papers, at NeurIPS, AIED, SIGCSE, FIE and ASEE and in IEEE Transactions on Education.
@@ -46,8 +50,7 @@ layout: default
     and LLM judges, and 8-bit quantization for on-device inference.
   </p>
   <p>
-    I am looking for research roles in LLM evaluation and applied research. Email is the best way
-    to reach me.
+    Email is the best way to reach me.
   </p>
   </div>
 </section>
@@ -110,24 +113,32 @@ layout: default
   <div class="news">
     <div class="news__list">
   <ul class="dated">
-    {% for item in site.data.news limit:6 %}
+    {% for item in site.data.news limit:7 %}
     <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
     {% endfor %}
   </ul>
   <details>
     <summary>Older news</summary>
     <ul class="dated">
-      {% for item in site.data.news offset:6 %}
+      {% for item in site.data.news offset:7 %}
       <li><span class="dated__when">{{ item.date }}</span><span>{{ item.content }}</span></li>
       {% endfor %}
     </ul>
   </details>
     </div>
+    <div class="news__media">
+    <figure class="news__photos news__photos--grad">
+      <div class="news__tall"><img src="{{ '/assets/images/news/grad-stage.jpg' | relative_url }}" alt="{{ site.author }} shaking hands on stage while receiving the diploma cover at commencement" width="900" height="1350" loading="lazy"></div>
+      <img src="{{ '/assets/images/news/grad-diploma.jpg' | relative_url }}" alt="{{ site.author }} in doctoral regalia with arms spread, holding the Kennesaw State University diploma cover" width="1100" height="733" loading="lazy">
+      <img src="{{ '/assets/images/news/grad-campus.jpg' | relative_url }}" alt="{{ site.author }} in doctoral regalia holding the diploma cover, standing with a faculty member in regalia" width="1100" height="733" loading="lazy">
+      <figcaption>Kennesaw State University commencement, December 2026.</figcaption>
+    </figure>
     <figure class="news__photos">
       <img src="{{ '/assets/images/news/neurips-poster.jpg' | relative_url }}" alt="{{ site.author }} standing beside the CogBench poster at NeurIPS 2026" width="1100" height="825" loading="lazy">
       <img src="{{ '/assets/images/news/neurips-welcome.jpg' | relative_url }}" alt="{{ site.author }} beside the Welcome to Atlanta NeurIPS 2026 sign" width="1100" height="825" loading="lazy">
       <figcaption>Presenting the CogBench poster at NeurIPS 2026 in Atlanta, December 2026.</figcaption>
     </figure>
+    </div>
   </div>
 </section>
 
