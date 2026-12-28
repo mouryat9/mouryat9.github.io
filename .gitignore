@@ -10,3 +10,4 @@ Gemfile.lock
 
 # Keep resume source local only (contains phone number)
 Mourya-Resume-Apple.docx
+.preview/

@@ -1,35 +1,40 @@
+# News, newest first. content: HTML allowed.
+
+- date: "Dec 2026"
+  content: "Defended my PhD dissertation, <em>Multimodal AI for Interactive Tutoring and Cognitive Assessment in Education</em>, at Kennesaw State University."
+
+- date: "Dec 2026"
+  content: "<a href=\"https://cogbench.us\">cogbench.us</a> relaunched as an open leaderboard: anyone can submit a model's generations and get scored."
+
+- date: "Dec 2026"
+  content: "Paper on student reflection analytics and NLI faithfulness guardrails at <strong>LLM 2026</strong> in Las Vegas."
+
+- date: "Nov 2026"
+  content: "<strong>CogBench</strong> accepted to the <strong>NeurIPS 2026</strong> Evaluations &amp; Datasets Track."
+
 - date: "Jun 2026"
-  content: "Paper <strong>A Multimodal RAG Platform for Feedback-Adaptive Assessment and Cognitive Scaffolding</strong> published at <strong>AIED 2026</strong>."
-
-- date: "Feb 2026"
-  content: "Launched personal academic website!"
-
-- date: "Feb 2026"
-  content: "Building <strong>CogBench</strong>, a 27K+ question benchmark for cognitive-level control in LLM generation. Targeting <strong>NeurIPS 2026</strong>."
-
-- date: "Feb 2026"
-  content: "Developing <strong>AgentPDPR</strong>, an agentic recommender for teaching strategies. Targeting <strong>ACM RecSys 2026</strong>."
+  content: "Paper on a multimodal RAG platform for feedback-adaptive assessment published at <strong>AIED 2026</strong>."
 
 - date: "Jul 2025"
-  content: "Paper on Multimodal Quiz Generation accepted at <strong>AIED 2025</strong>."
+  content: "Paper on multimodal quiz generation accepted at <strong>AIED 2025</strong>."
 
 - date: "Jun 2025"
-  content: "Paper on LLM-driven Learning Analytics accepted at <strong>ASEE 2025</strong>."
+  content: "Paper on LLM-driven learning analytics accepted at <strong>ASEE 2025</strong>."
 
 - date: "May 2025"
-  content: "Started second research internship at <strong>HP Inc.</strong>, working on on-device AI and model quantization."
+  content: "Started a second research internship at <strong>HP Inc.</strong>, working on on-device AI and model quantization."
 
 - date: "Oct 2024"
-  content: "Paper on Multimodal Quiz Generation via RAG with LLM-as-Judge Evaluation accepted at <strong>FIE 2025</strong>."
+  content: "Paper on multimodal quiz generation with LLM-as-judge evaluation accepted at <strong>FIE 2025</strong>."
 
 - date: "Jul 2024"
-  content: "Paper on Personalized Pedagogy accepted at <strong>AIED 2024</strong>."
+  content: "Paper on personalized pedagogy accepted at <strong>AIED 2024</strong>."
 
 - date: "May 2024"
-  content: "Started first research internship at <strong>HP Inc.</strong>, working on LLM-based document extraction."
+  content: "Started my first research internship at <strong>HP Inc.</strong>, working on LLM-based document extraction."
 
 - date: "Mar 2024"
-  content: "Paper on LLM-based Reflection Analysis accepted at <strong>SIGCSE 2024</strong>."
+  content: "Paper on LLM-based reflection analysis accepted at <strong>SIGCSE 2024</strong>."
 
 - date: "Aug 2023"
-  content: "Started PhD in Computer Science at <strong>Kennesaw State University</strong>."
+  content: "Started my PhD in Computer Science at <strong>Kennesaw State University</strong>."

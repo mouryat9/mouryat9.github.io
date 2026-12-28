@@ -1,0 +1,49 @@
+# Projects. featured: true gets a large card at the top.
+
+- name: "Classrooms"
+  kicker: "Dissertation platform"
+  featured: true
+  description: "A three-tier learning platform: multimodal RAG over lecture videos (Whisper, CLIP and OCR), Bloom's-aligned cognitive scaffolding for generating assessments, and adaptive tutoring with Bloom's-aware retrieval. Evaluated on 11 software engineering lectures with a four-LLM judge panel reaching 89.6% agreement."
+  tags: ["Multimodal RAG", "Bloom's Taxonomy", "Whisper", "FAISS"]
+  link: "https://classrooms.work"
+  link_label: "classrooms.work"
+
+- name: "CogBench"
+  kicker: "NeurIPS 2026"
+  featured: true
+  description: "A benchmark for Bloom-level adherence in LLM question generation. It asks whether a model can still hit a target cognitive level when the verbs that usually signal that level are taken away. 18,720 generations from 13 models over 120 OpenStax passages in 8 subjects, scored by a 28-rule checker and a fine-tuned BERT classifier."
+  tags: ["Benchmark", "LLM evaluation", "Open leaderboard"]
+  link: "https://cogbench.us"
+  link_label: "cogbench.us"
+
+- name: "Hopscotch"
+  kicker: "Research design tool"
+  featured: true
+  description: "A web app that walks educators through designing a research study in nine guided steps, with a local LLM and RAG as the tutor. Includes classroom management, a conceptual framework editor and PDF export."
+  tags: ["FastAPI", "React", "Ollama", "RAG"]
+  link: "https://hopscotch4all.com"
+  link_label: "hopscotch4all.com"
+
+- name: "Reflection analytics with faithfulness guardrails"
+  description: "Extracts the topics students struggle with from their written reflections using LLMs, then tests whether NLI-based faithfulness guardrails actually catch the topics that are not grounded in the text."
+  tags: ["Learning analytics", "NLI", "Faithfulness"]
+
+- name: "Cogni-Reflect"
+  description: "A learning analytics platform for lecture video Q&amp;A with student and teacher dashboards, course management and interaction tracking for educational research."
+  tags: ["React", "FastAPI", "MongoDB"]
+
+- name: "AgentPDPR"
+  description: "An agentic recommender for pedagogical design patterns. Multi-strategy planning (ReAct, decomposition, adaptive routing) over 300+ structured patterns, with educator profiling, self-critique and session memory."
+  tags: ["Agentic AI", "Recommender", "LiteLLM"]
+
+- name: "PDPR Explorer"
+  description: "A RAG app that helps educators find pedagogical solutions: describe a teaching challenge and it retrieves relevant design patterns, grades their relevance and writes a contextual answer."
+  tags: ["Streamlit", "RAG", "LLaMA"]
+
+- name: "Multimodal Quiz Generator"
+  description: "Generates quizzes from lecture videos end to end: ingestion, Whisper transcription, FAISS indexing and LLaMA-based generation of multiple-choice, short-answer and higher-order questions."
+  tags: ["Whisper", "Next.js", "LLaMA"]
+
+- name: "On-device AI at HP Inc."
+  description: "Fine-tuned transformers for PII detection on scanned documents with W8A8 quantization (4x compression), deployed on printer CPUs. Built LLM-based field extraction pipelines for production edge hardware."
+  tags: ["Edge AI", "ONNX", "Quantization"]

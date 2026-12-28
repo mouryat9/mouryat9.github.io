@@ -1,81 +1,98 @@
-# Publications — newest first.
+# Publications, newest first.
 # authors: HTML allowed; Mourya's name is bolded.
-# selected: true → shown on the homepage "Selected Publications" panel.
+# tag: short venue label shown beside the title.
+# links: any of pdf, code, project, arxiv.
+# hide_year: true when the venue text already ends with the year.
+
+- title: "CogBench: Measuring How Bloom-Level Adherence in LLM Question Generation Depends on Verb Cues"
+  authors: "<strong>Mourya Teja Kunuku</strong>"
+  venue: "Conference on Neural Information Processing Systems (NeurIPS), Evaluations & Datasets Track"
+  tag: "NeurIPS"
+  year: 2026
+  links:
+    project: "https://cogbench.us"
+    code: "https://github.com/mouryat9/CogBench/tree/main/v2"
+
+- title: "LLM-Based Student Reflection Analytics and Evaluation of NLI Faithfulness Guardrails"
+  authors: "<strong>Mourya Teja Kunuku</strong>, Nasrin Dehbozorgi"
+  venue: "LLM 2026, Las Vegas"
+  hide_year: true
+  tag: "LLM"
+  year: 2026
+  links: {}
 
 - title: "A Multimodal RAG Platform for Feedback-Adaptive Assessment and Cognitive Scaffolding"
   authors: "<strong>Mourya Teja Kunuku</strong>, Nasrin Dehbozorgi"
   venue: "International Conference on Artificial Intelligence in Education (AIED)"
+  tag: "AIED"
   year: 2026
-  selected: true
-  image: ""
+  links: {}
+
+- title: "Multimodal AI for Interactive Tutoring and Cognitive Assessment in Education"
+  authors: "<strong>Mourya Teja Kunuku</strong>"
+  venue: "PhD dissertation, Kennesaw State University"
+  tag: "Dissertation"
+  year: 2026
   links: {}
 
 - title: "Exploring Multimodal Quiz Generation and Evaluation Aligned with Higher-Order Learning Objectives in Bloom's Taxonomy"
   authors: "<strong>Mourya Teja Kunuku</strong>, Nasrin Dehbozorgi"
   venue: "International Conference on Artificial Intelligence in Education (AIED)"
+  tag: "AIED"
   year: 2025
-  selected: true
-  image: ""
   links:
     pdf: "https://doi.org/10.1007/978-3-031-99261-2_49"
 
 - title: "Multimodal Quiz Generation via RAG with LLM-as-Judge Evaluation"
   authors: "<strong>Mourya Teja Kunuku</strong>, Nasrin Dehbozorgi"
   venue: "IEEE Frontiers in Education Conference (FIE)"
+  tag: "FIE"
   year: 2025
-  selected: true
-  image: ""
   links: {}
 
 - title: "From Reflection to Insight: Using LLM to Improve Learning Analytics in Higher Education"
   authors: "Nasrin Dehbozorgi, <strong>Mourya Teja Kunuku</strong>"
   venue: "ASEE Annual Conference & Exposition"
+  tag: "ASEE"
   year: 2025
-  selected: true
-  image: ""
   links:
     pdf: "https://peer.asee.org/from-reflection-to-insight-using-llm-to-improve-learning-analytics-in-higher-education"
 
 - title: "Exploring the Influence of Emotional States in Peer Interactions on Students' Academic Performance"
   authors: "Nasrin Dehbozorgi, <strong>Mourya Teja Kunuku</strong>"
   venue: "IEEE Transactions on Education, 67(3)"
+  tag: "IEEE ToE"
   year: 2024
-  selected: true
-  image: ""
   links:
     pdf: "https://doi.org/10.1109/TE.2023.3335171"
 
 - title: "Personalized Pedagogy Through a LLM-Based Recommender System"
   authors: "Nasrin Dehbozorgi, <strong>Mourya Teja Kunuku</strong>, Seyedamin Pouriyeh"
   venue: "International Conference on Artificial Intelligence in Education (AIED)"
+  tag: "AIED"
   year: 2024
-  selected: true
-  image: ""
   links:
     pdf: "https://doi.org/10.1007/978-3-031-64312-5_8"
 
 - title: "An LLM-based Reflection Analysis Tool for Identifying and Addressing Challenging Topics"
   authors: "Nasrin Dehbozorgi, <strong>Mourya Teja Kunuku</strong>"
   venue: "ACM Technical Symposium on Computer Science Education (SIGCSE TS)"
+  tag: "SIGCSE"
   year: 2024
-  selected: false
-  image: ""
   links:
     pdf: "https://doi.org/10.1145/3626253.3635601"
 
 - title: "Enhanced Speech Recognition via A TensorFlow-Powered Lip Reading Model for Educational Applications"
   authors: "<strong>Mourya Teja Kunuku</strong>, Nasrin Dehbozorgi"
   venue: "ASEE Southeast Section Conference"
+  tag: "ASEE SE"
   year: 2024
-  selected: false
-  image: ""
   links: {}
 
 - title: "Affective Computing: A Topic-Based SER Approach on Collaborative Discussions in Academic Setting"
   authors: "Nasrin Dehbozorgi, <strong>Mourya Teja Kunuku</strong>"
   venue: "IEEE Frontiers in Education Conference (FIE)"
+  tag: "FIE"
   year: 2023
-  selected: false
-  image: ""
   links:
     pdf: "https://doi.org/10.1109/FIE58773.2023.10342963"
